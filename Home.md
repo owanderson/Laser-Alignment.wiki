@@ -1,4 +1,4 @@
-![](http://url/to/img.png)
+![](https://github.com/owanderson/Laser-Alignment/blob/master/Logo.png)
 
 
 Welcome to the Laser-Alignment wiki!
